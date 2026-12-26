@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zekeyoung4848-lab.github.io/zekes-pickle-patch-paradise/sitemap.xml
